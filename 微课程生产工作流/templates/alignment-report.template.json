@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "audio_sha256": "REPLACE_WITH_FORMAL_AUDIO_SHA256",
+  "srt_sha256": "REPLACE_WITH_CURRENT_CAPTION_SRT_SHA256",
+  "method": "asr_reviewed",
+  "source_evidence": "说明怎样从正式音频取得起止时间，并记录听审位置或对齐工具输出",
+  "cues": [
+    {
+      "number": 1,
+      "audio_start": 0.0,
+      "audio_end": 1.0,
+      "heard_text": "这一条字幕在音频中实际听到的文字"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "course_name": "淘课 · AI落地官赋能营",
+  "episode_id": null,
+  "episode_header": null,
+  "workflow_release": null,
+  "section_order_approved": false,
+  "section_order_approval_evidence": null,
+  "sections": [
+    {
+      "section_id": null,
+      "section_title": null,
+      "segment_state_file": null,
+      "video_file": null,
+      "video_sha256": null,
+      "srt_file": null,
+      "srt_sha256": null,
+      "closing_checked": false,
+      "opening_checked": false
+    }
+  ],
+  "progress": {
+    "section_only": true,
+    "labels": [],
+    "added_only_to_merged_episode": true
+  },
+  "transition": {
+    "semantic_pause_seconds": 1.0,
+    "fade_out_seconds": 0.2,
+    "fade_in_seconds": 0.2,
+    "neutral_color": "#F4F8F5"
+  },
+  "merged_episode": {
+    "video_file": null,
+    "video_sha256": null,
+    "srt_file": null,
+    "srt_sha256": null,
+    "qa_report_file": null,
+    "review_status": "pending"
+  }
+}

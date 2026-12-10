@@ -1,0 +1,24 @@
+@font-face{font-family:CourseSans;src:url('./assets/NotoSansSC.ttf')}
+:root{
+  --canvas-width:1920px;--canvas-height:1080px;
+  --bg:#F4F8F5;--mint:#C3D9C9;--green:#527A65;--ink:#293F36;--gold:#C19A64;
+  --left:70px;--right:70px;--header-top:52px;--header-rule-y:144px;
+  --body-top:185px;--body-bottom:845px;--caption-rule-y:874px;--caption-bottom:46px;
+  --header-size:34px;--title-size:64px;--body-size:38px;--caption-size:40px;
+}
+*{box-sizing:border-box}
+html,body{width:var(--canvas-width);height:var(--canvas-height);margin:0;overflow:hidden;background:var(--bg);font-family:CourseSans,'Microsoft YaHei',sans-serif;color:var(--ink)}
+.series-header{position:absolute;left:var(--left);right:var(--right);top:var(--header-top);height:92px;display:flex;align-items:flex-start;justify-content:space-between;border-bottom:2px solid #D0E0D4}
+.series-name{font-size:var(--header-size);font-weight:400;color:var(--green);letter-spacing:1px;white-space:nowrap;line-height:1.35}
+.series-logo{width:76px;height:76px;object-fit:contain;margin-top:-7px;flex:none}
+.series-body{position:absolute;left:var(--left);right:var(--right);top:var(--body-top);bottom:calc(var(--canvas-height) - var(--body-bottom));overflow:hidden}
+.series-caption{position:absolute;left:var(--left);right:var(--right);top:var(--caption-rule-y);bottom:var(--caption-bottom);border-top:2px solid #C8DACD;display:flex;align-items:center;justify-content:center;padding:22px 70px 0}
+.series-caption span{max-width:1600px;font-size:var(--caption-size);font-weight:600;line-height:1.38;text-align:center}
+.demo-title{font-size:var(--title-size);line-height:1.16;margin:40px 0 20px;font-weight:800}
+.demo-sub{font-size:31px;color:var(--green);margin:0}
+.demo-flow{display:flex;align-items:center;gap:20px;margin-top:56px;width:1120px}
+.demo-step{background:#fff;border:3px solid var(--mint);border-radius:25px;min-width:275px;padding:28px 30px;box-shadow:0 10px 0 #DFEAE1}
+.demo-step b{display:block;font-size:39px;color:var(--green);margin-bottom:8px}.demo-step span{font-size:28px}
+.demo-arrow{font-size:52px;color:var(--green)}
+.demo-character{position:absolute;right:28px;bottom:0;width:360px;height:600px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 12px 16px rgba(41,63,54,.14))}
+.demo-note{position:absolute;left:0;bottom:32px;font-size:25px;color:#7A8F7F}

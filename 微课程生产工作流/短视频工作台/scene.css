@@ -1,0 +1,23 @@
+@font-face{font-family:StudioNoto;src:url("font.ttf");font-display:swap}
+.stage {position:relative; width:100%; height:auto; flex:none; overflow:hidden; container-type:inline-size; isolation:isolate; font-family:StudioNoto,"Microsoft YaHei",sans-serif}
+.element {position:absolute; box-sizing:border-box; line-height:1.2; user-select:none}
+.element.text {white-space:pre-wrap; overflow:hidden; overflow-wrap:anywhere}
+.element.template-title {text-wrap:balance}
+.element.text.chapter-label {white-space:nowrap}
+.element.serif {font-family:SimSun,"Songti SC","Noto Serif CJK SC","Noto Serif SC",StudioNoto,"Microsoft YaHei",sans-serif}
+.element.image {object-fit:contain}
+.element.shape>svg,.shape-preview>svg {display:block;width:100%;height:100%;pointer-events:none}
+.stage .video-progress {position:absolute;inset:auto 0 0;height:max(3px,.40%);z-index:1000;background:rgb(127 127 127 / 30%);pointer-events:none}
+.stage .video-progress>div {height:100%}
+.episode-progress {position:absolute;inset:auto 0 0;height:7.4%;z-index:1000;background:#272a29;color:#a6b0ac;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-content:end;gap:1.1%;padding:0 4.6% .65cqw;font-size:1.35cqw;line-height:1.28;pointer-events:none}
+.episode-progress>div {display:grid;gap:.34cqw;min-width:0}
+.episode-progress span {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;padding:.14em .3em;border-radius:.18em}
+.episode-progress .current span {background:#3b5147;color:#f4fff7;font-weight:700}
+.episode-progress .complete span {color:#d0d8d4}
+.episode-progress>div>div {background:#484e4b;height:max(2px,.31cqw);border-radius:8px;overflow:hidden}
+.episode-progress i {display:block;height:100%;background:var(--chapter-fill,#2fa37e);transform-origin:left;border-radius:inherit}
+.shot-video,.shot-backdrop {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.stage .subtitle {position:absolute; left:7%; width:86%; bottom:6%; z-index:1001;text-align:center; color:#fff; font-size:3cqw; line-height:1.18; font-weight:700; white-space:pre-wrap; text-wrap:balance; overflow-wrap:anywhere; pointer-events:none; text-shadow:0 1px 4px #000,0 1px 8px #000}
+.stage .subtitle.above-footer {bottom:10%;font-size:2.4cqw}
+.stage .subtitle.light-caption {color:#293f36;text-shadow:0 1px 2px #f5f9f1}
+.stage .subtitle.fixed-caption {bottom:auto;left:8%;width:84%;text-shadow:none}

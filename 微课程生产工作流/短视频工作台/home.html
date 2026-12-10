@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio · 短视频制作</title>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="scene.css">
+<link rel="stylesheet" href="template-builder.css">
+<link rel="stylesheet" href="collaboration.css">
+</head>
+<body>
+<div id="shell">
+  <aside id="sidebar">
+    <div class="brand"><span aria-hidden="true">◈</span> Studio</div>
+    <section id="workspace-controls" aria-label="工作区" hidden></section>
+    <button id="new-folder">＋ 新建项目</button>
+    <nav id="tree" aria-label="项目文件夹"></nav>
+    <div class="sidebar-shortcuts">
+      <a class="editor-link" href="editor">自由剪辑</a>
+      <a id="video-library-link" class="editor-link" href="./?view=videos">视频库</a>
+    </div>
+    <section id="studio-account" class="studio-account" aria-label="当前账号" hidden></section>
+  </aside>
+  <header><div id="crumb"></div><div id="header-actions"></div></header>
+  <main id="main">
+    <div id="conversation-scroll">
+      <div id="content"></div>
+      <section id="production-progress" class="task-progress" aria-label="制作进度" hidden></section>
+    </div>
+    <div id="composer-host" hidden>
+      <div id="clarification-host" hidden></div>
+      <div id="composer-entry"></div>
+    </div>
+  </main>
+  <aside id="review-dock" hidden></aside>
+</div>
+<input id="uploads" type="file" multiple hidden accept=".pptx,.docx,.txt,.md,.pdf,.png,.jpg,.jpeg,.webp,.mp3,.wav,.m4a,.ogg,.srt,.mp4,.webm">
+<div id="alert" role="status" hidden></div>
+<dialog id="dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title"></h2><div id="dialog-fields"></div><div class="actions"><button value="cancel">取消</button><button value="ok" class="primary">确定</button></div></form></dialog>
+<dialog id="studio-members" aria-labelledby="studio-members-title">
+  <form method="dialog">
+    <h2 id="studio-members-title">已登录的企业成员</h2>
+    <ul id="studio-member-list"></ul>
+    <button>关闭</button>
+  </form>
+</dialog>
+<script type="module" src="home.js"></script>
+</body>
+</html>

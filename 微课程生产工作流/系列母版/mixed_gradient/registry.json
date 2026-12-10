@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "series": "淘课 AI落地官赋能营",
+  "active_version": null,
+  "versions": [
+    {
+      "version": "v1",
+      "status": "pending_review",
+      "preview_kind": "conceptual_mockup",
+      "style_id": "mixed_gradient",
+      "source_html": "v1/template.html",
+      "shell_html": "v1/shell.html",
+      "reference_content": "v1/reference-content.json",
+      "source_css": "v1/theme.css",
+      "preview_png": "v1/sample.png",
+      "assets": [
+        {
+          "id": "VIS-5c78651666eb",
+          "file": "v1/assets/logo.png",
+          "role": "brand_logo",
+          "sha256": "5c78651666eb054e3a91d63d7aeb657092ea3850d02bc02561287510355672ad"
+        },
+        {
+          "id": "FONT-NotoSansSC",
+          "file": "v1/assets/NotoSansSC.ttf",
+          "role": "font",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+        }
+      ],
+      "source_html_sha256": "00637d3e995d556ea14b9e691ae4c54653442a44ed85210e0d9c80c608864afb",
+      "shell_html_sha256": "b2c4c69d448037117c77c198d6e29043e225d13f732ae8694d52713bf721d700",
+      "reference_content_sha256": "a069b3791adb097b04cea54181e87ba2f8066724556d22063aaa742302b17c90",
+      "demo_body_sha256": "d0b24895732db26166932cf7f4e8a9048692d7d57a3b16e608426a914bd66492",
+      "source_css_sha256": "e47b0bdb5a95c5a464348f16f2ceee5948ef59a9fc0eb51ba31fd765989b23bf",
+      "preview_png_sha256": "fc33902e9784ed227333fefbbb3311299a12d33458e9ea5bf835923f872fc751",
+      "user_approval_evidence": null,
+      "locked_regions": [
+        "header",
+        "logo",
+        "header_rule",
+        "caption_zone",
+        "palette",
+        "type_scale"
+      ],
+      "flexible_regions": [
+        "chapter_text",
+        "body_scene",
+        "role_asset",
+        "caption_text",
+        "timeline",
+        "background_image"
+      ]
+    }
+  ]
+}

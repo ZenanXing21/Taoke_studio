@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "workflow_release": {
+    "scope": "microcourse",
+    "version": null
+  },
+  "segment_id": "REPLACE_ID",
+  "title": "REPLACE_TITLE",
+  "course_name": "淘课 · AI落地官赋能营",
+  "episode_id": null,
+  "episode_header": null,
+  "section_id": null,
+  "section_title": null,
+  "route": "html_motion",
+  "animation_engine": "html_seek",
+  "stage": "brief",
+  "script": {
+    "file": null,
+    "sha256": null,
+    "status": "pending",
+    "approval_evidence": null,
+    "prompt_spoken_file": null
+  },
+  "teacher_narration": {
+    "analysis_file": null,
+    "page_design_file": null,
+    "timed_script_file": null,
+    "approval_status": "pending_user_review",
+    "approved_version": null,
+    "approval_evidence": null
+  },
+  "audio": {
+    "file": null,
+    "sha256": null,
+    "voice_name_or_id": null,
+    "text_check": "not_checked"
+  },
+  "srt": {
+    "file": null,
+    "sha256": null,
+    "calibrated_file": null,
+    "calibrated_sha256": null,
+    "screen_file": null,
+    "screen_sha256": null,
+    "alignment_report_file": null,
+    "alignment_report_sha256": null,
+    "alignment_review_status": "pending",
+    "alignment_review_evidence": null,
+    "alignment_review_report_sha256": null,
+    "caption_review_status": "pending",
+    "caption_review_evidence": null,
+    "caption_review_audio_sha256": null,
+    "caption_review_srt_sha256": null
+  },
+  "storyboard": {
+    "file": null,
+    "sha256": null,
+    "audio_sha256": null,
+    "srt_sha256": null,
+    "granularity_instruction": null,
+    "granularity_user_evidence": null,
+    "status": "pending",
+    "user_approval_evidence": null,
+    "approved_sha256": null
+  },
+  "visual": {
+    "style_id": "soft_green",
+    "style_status": "existing_scheme",
+    "content_type": null,
+    "background_mode": "auto",
+    "instructor_id": null,
+    "presence": "none",
+    "character_plan": {
+      "mode": "auto",
+      "role_asset_ids": {},
+      "beats": [],
+      "reason": null,
+      "user_approval_evidence": null
+    },
+    "brand_asset_ids": [],
+    "other_asset_ids": [],
+    "assets": [],
+    "new_asset_review_file": null
+  },
+  "series_template": {
+    "version": null,
+    "style_id": null,
+    "status": "pending",
+    "source_html_file": null,
+    "source_html_sha256": null,
+    "shell_html_file": null,
+    "shell_html_sha256": null,
+    "source_css_file": null,
+    "source_css_sha256": null,
+    "preview_file": null,
+    "preview_sha256": null,
+    "user_approval_evidence": null,
+    "locked_regions": []
+  },
+  "animation": {
+    "html_file": null,
+    "html_sha256": null,
+    "composed_from_template_version": null,
+    "storyboard_sha256": null,
+    "scene_file": null,
+    "scene_sha256": null,
+    "scene_css_file": null,
+    "scene_css_sha256": null,
+    "motion_js_file": null,
+    "motion_js_sha256": null,
+    "background_image_file": null,
+    "background_image_sha256": null
+  },
+  "keyframes": {
+    "version": null,
+    "files": [],
+    "scene_frames": [],
+    "storyboard_sha256": null,
+    "template_version": null,
+    "status": "pending",
+    "user_approval_evidence": null
+  },
+  "motion_sample": {
+    "version": null,
+    "file": null,
+    "storyboard_sha256": null,
+    "template_version": null,
+    "keyframes_version": null,
+    "status": "pending",
+    "user_approval_evidence": null,
+    "qa_report_file": null
+  },
+  "delivery": {
+    "video_file": null,
+    "video_sha256": null,
+    "srt_file": null,
+    "qa_report_file": null,
+    "caption_check_status": "not_checked",
+    "caption_check_evidence": null,
+    "caption_check_video_sha256": null,
+    "caption_check_srt_sha256": null
+  },
+  "review": {
+    "keyframes": "not_checked",
+    "encoded_video": "not_checked",
+    "manual_audio": "not_checked"
+  },
+  "accepted_exceptions": []
+}

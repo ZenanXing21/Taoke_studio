@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>淘课 Studio · 短视频工作台</title>
+<link rel="stylesheet" href="scene.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="template-builder.css"><link rel="stylesheet" href="collaboration.css"></head>
+<body>
+<header class="topbar"><a id="back-chat" class="quiet" href="./">‹ 返回聊天</a>
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>淘课 <b>Studio</b></span></div>
+  <div class="project-control"><select id="projects" aria-label="切换项目"></select><button id="new-project" class="icon" title="新建项目" aria-label="新建项目">＋</button></div>
+  <div class="top-actions"><span id="status" role="status">正在加载</span><button id="edit-control" class="quiet" hidden>编辑交接</button><button id="video-history" class="quiet">历史版本</button><button id="studio-signout" class="quiet" hidden>退出 Studio</button><button id="save" class="quiet">保存</button><button id="export" class="accent">↑ 导出视频</button></div>
+</header>
+<main class="workspace">
+  <aside class="left panel">
+    <nav class="tabs" aria-label="素材与创作"><button data-tab="layers" aria-pressed="false">图层</button><button data-tab="media" aria-pressed="true">素材</button><button data-tab="templates" aria-pressed="false">模板</button><button data-tab="ai" aria-pressed="false">创作助手</button></nav>
+    <section id="tab-layers" class="tab-content" hidden>
+      <div class="section-head"><h2>当前镜头图层</h2><button id="layer-text" class="small">＋ 文本框</button></div>
+      <div id="layer-tree" tabindex="-1" role="region" aria-label="当前镜头图层" aria-keyshortcuts="Delete"></div>
+    </section>
+    <section id="tab-media" class="tab-content">
+      <div class="section-head"><h2>项目素材</h2><button id="upload" class="small">＋ 导入</button></div>
+      <button id="upload-directory" class="small full">导入文件夹</button>
+      <div id="wan-controls" hidden>
+        <button id="wan-generate" class="small">万相生成镜头</button>
+        <div id="wan-job" aria-live="polite"></div>
+      </div>
+      <input id="file" type="file" multiple hidden accept=".png,.jpg,.jpeg,.webp,.mp4,.webm,.mp3,.wav,.m4a,.aac,.ogg,.txt,.md,.markdown,.json,.docx,.pptx,.pdf,.srt">
+      <input id="search" type="search" placeholder="搜索素材与参考资料" aria-label="搜索素材">
+      <select id="media-directory" aria-label="素材文件夹" hidden></select>
+      <div id="media-kinds" class="chips"><button data-kind="全部" aria-pressed="true">全部</button><button data-kind="图片">图片</button><button data-kind="视频">视频</button><button data-kind="文档">文档</button><button data-kind="音频">音频</button><button data-kind="字幕">字幕</button><button data-kind="动效">动效</button></div>
+      <div id="media-items" class="media-items"></div>
+    </section>
+    <section id="tab-templates" class="tab-content" hidden>
+      <div class="section-head"><h2>模板库</h2><button id="save-template" class="small">＋ 项目存为模板</button></div>
+      <button id="new-markdown-template" class="small full">＋ 新建模板</button>
+      <div id="templates"></div>
+    </section>
+    <section id="tab-ai" class="tab-content" hidden>
+      <div class="section-head"><h2>创作助手</h2></div>
+      <label for="provider">生成方式</label><select id="provider"></select>
+      <label for="prompt">你的想法</label>
+      <textarea id="prompt" rows="6" placeholder="例如：标题：让例会更短。生成一段深绿信息动画，先出现问题，再展示三个步骤。输入 @ 选素材。"></textarea>
+      <div id="mentions" class="mentions" hidden></div>
+      <div id="references" class="chips refs"></div>
+      <label for="generation-mode">生成目标</label>
+      <select id="generation-mode"><option value="shot">可编辑分镜</option><option value="template">可编辑模板</option></select>
+      <button id="generate" class="accent full">✧ 生成草稿</button>
+      <div id="draft" hidden></div>
+      <details><summary>语音合成</summary>
+        <textarea id="tts-text" rows="3" placeholder="粘贴已确认的口播" aria-label="配音文本"></textarea>
+        <button id="tts" class="small full">生成配音并导入</button>
+      </details>
+    </section>
+    <footer class="panel-foot"><span class="online"></span> 本机工作区</footer>
+  </aside>
+  <section class="viewer panel" aria-label="视频预览">
+    <div class="viewer-header"><h2>监视器</h2><span id="shot-name"></span><select id="ratio" aria-label="画布比例"><option value="16:9">16:9</option><option value="9:16">9:16</option></select></div>
+    <div id="stage-wrap"><div id="frame" tabindex="0" role="region" aria-label="编辑画布" aria-keyshortcuts="Delete"></div></div>
+    <div class="transport">
+      <input id="monitor-scrub" type="range" min="0" max="0" value="0" step="0.001" aria-label="播放进度" title="拖动预览 · 方向键逐帧">
+      <input class="timecode" id="timecode" value="00:00:00:00" aria-label="播放头时间码" title="输入时:分:秒:帧，或秒数 · 30 fps">
+      <div class="transport-actions">
+        <button id="prev" class="icon" title="前一帧" aria-label="前一帧">‹</button>
+        <button id="play" class="play" title="播放 / 暂停 · 空格" aria-label="播放">▶</button>
+        <button id="next" class="icon" title="后一帧" aria-label="后一帧">›</button>
+      </div>
+      <span id="total" class="timecode dim"></span>
+    </div>
+  </section>
+  <aside class="inspector panel"><div class="section-head"><h2 id="inspector-title">属性检查器</h2><button id="copilot-toggle" class="small" aria-label="对话副驾驶" aria-pressed="false">对话副驾驶</button><button id="undo" class="icon" title="撤销 Ctrl+Z" aria-label="撤销">↶</button><button id="redo" class="icon" title="重做 Ctrl+Shift+Z" aria-label="重做">↷</button></div>
+    <div id="inspector"></div>
+    <div id="range-pane" hidden>
+      <div class="range-heading"><strong id="range-label"></strong><button id="range-close" class="small">属性</button></div>
+      <div class="pair"><label class="field"><span>入点（秒）</span><input id="range-start" type="number" step=".001"></label><label class="field"><span>出点（秒）</span><input id="range-end" type="number" step=".001"></label></div>
+      <div class="range-heading"><span>允许修改的轨道</span><button id="range-all" class="small">全选</button></div>
+      <div id="range-tracks"></div>
+      <label class="field"><span>修改意见</span><textarea id="range-prompt" rows="4" placeholder="例如：新增文本框「先定验收标准」"></textarea></label>
+      <button id="range-generate" class="accent full">生成局部提案</button>
+      <button id="range-chat" class="small full">在副驾驶修改选区</button>
+      <button id="range-frame" class="small full" hidden>识别原画并修改</button>
+      <p id="range-summary" aria-live="polite"></p>
+      <div class="row-actions"><button id="range-original" class="small" hidden>看原版</button><button id="range-on" class="small" hidden>查看修改</button><button id="range-apply" class="accent" hidden>只应用到选区</button></div>
+    </div>
+    <section id="copilot" hidden aria-label="对话副驾驶">
+      <iframe id="copilot-frame" title="Studio 对话副驾驶"></iframe>
+    </section>
+  </aside>
+  <section class="timeline panel" aria-label="剪辑时间线">
+    <div class="timeline-toolbar"><h2>时间线</h2><div class="edit-tools">
+      <button id="range-tool" class="small" aria-pressed="false" title="拖动划时间，单击轨道切换选中">时间选区</button><button id="add-group" class="small">＋ 组</button><button id="add-shot" class="small">＋ 镜头</button><button id="add-text" class="small">＋ 文本框</button><button id="add-shape" class="small">＋ 图形</button><button id="add-watermark" class="small">＋ 水印</button><button id="shared-background" class="small" aria-pressed="false">统一背景</button></div>
+      <div class="timeline-tools"><output id="timing-feedback" hidden></output><button id="timeline-follow" class="small" aria-pressed="true" title="让时间线横向跟随播放头">跟随播放</button><button id="snap" class="small" aria-pressed="true" title="对齐画布元素或时间线片段。拖动时按 Alt 暂停吸附">吸附</button>
+        <label class="zoom">缩放 <input id="zoom" type="range" min="55" max="250" value="100" aria-label="时间线缩放"></label></div>
+    </div>
+    <div id="timeline-scroll" tabindex="0" aria-label="时间线片段" aria-keyshortcuts="Delete ArrowLeft ArrowRight Shift+ArrowLeft Shift+ArrowRight"><div id="timeline-content"></div></div>
+  </section>
+</main>
+<div id="save-error" role="alert" hidden></div>
+<div id="notice" role="alert" hidden></div>
+<dialog id="dialog"><form method="dialog"><h2 id="dialog-title"></h2><div id="dialog-body"></div><div class="dialog-actions"><button value="cancel" class="small">取消</button><button value="ok" class="accent" id="dialog-ok">确定</button></div></form></dialog>
+<script type="module" src="studio.js"></script></body></html>
+

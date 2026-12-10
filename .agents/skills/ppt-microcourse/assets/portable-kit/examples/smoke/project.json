@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "engine": "html_seek",
+  "content_status": "technical_test",
+  "html": "index.html",
+  "audio": "test-tone.wav",
+  "srt": "subtitles.srt",
+  "audio_sha256": "c728ca5b855835aaf2aa8745bea72fade106ead206f468d476690d36d8776387",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration": 3,
+  "fonts": [
+    {
+      "family": "CourseSans",
+      "file": "fonts/NotoSansSC.ttf"
+    }
+  ]
+}

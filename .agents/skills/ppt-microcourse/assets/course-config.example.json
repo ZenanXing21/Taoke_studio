@@ -1,0 +1,103 @@
+{
+  "schema_version": 3,
+  "source_pptx": null,
+  "output_directory": null,
+  "voice": {
+    "provider": null,
+    "name": null,
+    "source_audio": null,
+    "source_srt": null,
+    "status": "not_verified",
+    "approval_evidence": null,
+    "rate_policy": "natural_lecturer",
+    "regenerate_only_when_requested": true
+  },
+  "timing": {
+    "narration_lead_seconds": 0.8,
+    "slide_tail_seconds": 0.5,
+    "interaction_holds_by_slide": {},
+    "actual_timeline_file": "timeline.json",
+    "force_target_duration": false
+  },
+  "capture": {
+    "backend": "macos-screen-capture-kit-window",
+    "app_bundle": "com.kingsoft.wpsoffice.mac",
+    "window_id": null,
+    "preflight_seconds": 8,
+    "preroll_seconds": 10,
+    "max_formal_attempts": 2,
+    "crop_xywh": null,
+    "recording_run_directory": "capture-run",
+    "attempt_policy_reason": null
+  },
+  "delivery": {
+    "formats": [
+      "mp4"
+    ],
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "sample_review_required": false
+  },
+  "validation": {
+    "long_background_capture_verified": false,
+    "spaces_switch_verified": false,
+    "wps_embedded_audio_verified": false,
+    "encoded_video_reviewed": false,
+    "audio_text_checked": false,
+    "manual_listening_done": false
+  },
+  "narration": {
+    "mode": "preserve",
+    "script_file": null,
+    "script_sha256": null,
+    "pptx_sha256": null,
+    "approval_status": "not_verified",
+    "approved_version": null,
+    "approval_evidence": null,
+    "selected_slides": [],
+    "consistency_review_file": null,
+    "require_review_for_new_or_changed_text": true,
+    "production_notes_separate_from_spoken_text": true,
+    "prompt_spoken_text_file": null,
+    "core_terms_file": null,
+    "pronunciation_notes_file": null,
+    "pre_generation_check_file": null,
+    "external_review_policy": "user_returned_production_audio_implies_approval",
+    "remind_review_before_user_generates_audio": true,
+    "approval_audio_file": null
+  },
+  "production_mode": null,
+  "source_materials": [],
+  "visual": {
+    "style_id": null,
+    "instructor_id": null,
+    "presence": "none",
+    "selection_mode": "follow_user_or_existing_project",
+    "style_status": "not_verified",
+    "instructor_status": "not_applicable",
+    "brand_assets": [],
+    "approval_evidence": null
+  },
+  "accepted_exceptions": [],
+  "animation_engine": null,
+  "archive": {
+    "root": "~/Desktop/微课程",
+    "clip_id": null,
+    "clip_directory": null,
+    "current_version": null,
+    "manifest_file": "归档清单.json",
+    "preserve_original_locations": true,
+    "verify_sha256": true,
+    "audio_script_binding_required": true
+  },
+  "asset_library": {
+    "root": "~/Desktop/微课程/资产库",
+    "index_file": "资产索引.json",
+    "selected_asset_ids": [],
+    "copy_used_assets_into_project": true,
+    "include_private_library_when_sharing_skill": false
+  }
+}

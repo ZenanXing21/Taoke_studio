@@ -1,0 +1,38 @@
+@font-face{font-family:CourseSans;src:url('./assets/NotoSansSC.ttf')}
+:root{--light:#F4F8F5;--dark:#395446;--ink:#293F36;--white:#F0F4EA;--mid:#527A65;--mint:#C3D9C9}
+*{box-sizing:border-box}
+html,body{width:1920px;height:1080px;margin:0;overflow:hidden;font-family:CourseSans,'Microsoft YaHei',sans-serif}
+body{position:relative;background:var(--light);color:var(--ink)}
+.background-base,.background-image,.background-tint{position:absolute;inset:0;pointer-events:none}
+.background-base{background:var(--light)}
+body[data-mode="dark"] .background-base{background:var(--dark)}
+body[data-mode="gradient"] .background-base{background:linear-gradient(90deg,#F4F8F5 0%,#DFEDE2 28%,#395446 55%,#395446 100%)}
+.background-image{background-position:center;background-size:cover;opacity:0}
+body[data-has-image="true"] .background-image{opacity:1}
+body[data-has-image="true"] .background-tint{background:rgba(244,248,245,.84)}
+body[data-has-image="true"][data-mode="dark"] .background-tint{background:rgba(41,63,54,.83)}
+body[data-has-image="true"][data-mode="gradient"] .background-tint{background:linear-gradient(90deg,rgba(244,248,245,.88),rgba(223,237,226,.79) 38%,rgba(57,84,70,.82) 100%)}
+.series-header,.series-body,.series-caption{position:absolute;z-index:1}
+.series-header{top:52px;left:70px;right:70px;height:92px;display:flex;align-items:flex-start;justify-content:space-between;border-bottom:2px solid rgba(82,122,101,.36)}
+.series-name{font-size:32px;font-weight:600;letter-spacing:1px;line-height:1.35;white-space:nowrap}
+.series-logo{width:76px;height:76px;object-fit:contain;margin-top:-7px;background:#F0F4EA;border-radius:9px}
+.series-body{top:185px;left:70px;right:70px;height:660px;overflow:hidden}
+.series-caption{top:874px;left:70px;right:70px;bottom:46px;display:flex;align-items:center;justify-content:flex-start;padding:22px 0 0}
+.series-caption span{font-size:36px;font-weight:600;line-height:1.38;max-width:950px}
+body[data-mode="dark"]{color:var(--white)}
+body[data-mode="dark"] .series-header{border-color:rgba(184,211,188,.46)}
+body[data-mode="gradient"] .series-header{border-color:rgba(82,122,101,.36)}
+.lesson{padding-top:4px}.lesson-kicker{font-size:28px;font-weight:700;color:var(--mid);letter-spacing:3px}
+.lesson-title{font-size:64px;line-height:1.16;margin:18px 0 58px;font-weight:800}
+.lesson-columns{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.concept,.practice{min-height:418px;padding:26px 30px}
+.concept{border-left:8px solid var(--mid)}.practice{border-left:8px solid #B8D3BC}
+.column-label{font-size:26px;font-weight:700;letter-spacing:3px;margin-bottom:22px}
+.concept h2,.practice h2{font-size:43px;line-height:1.25;margin:0 0 22px}
+.concept p{font-size:30px;margin:0 0 50px}.concept-graph{display:flex;align-items:center;gap:18px;font-size:32px;font-weight:700}
+.concept-graph span{padding:15px 20px;border-radius:12px;background:rgba(195,217,201,.55)}.concept-graph b{font-size:34px;color:var(--mid)}
+.practice ol{font-size:33px;line-height:1.9;margin:0;padding-left:42px}
+body[data-mode="gradient"] .practice{color:var(--white)}
+body[data-mode="gradient"] .practice .column-label{color:#E3F1E4}
+body[data-mode="dark"] .lesson-kicker,body[data-mode="dark"] .concept-graph b{color:#C8DEC9}
+body[data-mode="dark"] .concept-graph span{background:rgba(184,211,188,.15)}

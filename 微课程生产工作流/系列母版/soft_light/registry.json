@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "series": "淘课 AI落地官赋能营",
+  "active_version": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "status": "approved",
+      "source_html": "v1/template.html",
+      "shell_html": "v1/shell.html",
+      "reference_content": "v1/reference-content.json",
+      "source_css": "v1/theme.css",
+      "preview_png": "v1/sample.png",
+      "assets": [
+        {
+          "id": "VIS-5c78651666eb",
+          "file": "v1/assets/logo.png",
+          "role": "brand_logo",
+          "sha256": "5c78651666eb054e3a91d63d7aeb657092ea3850d02bc02561287510355672ad"
+        },
+        {
+          "id": "VIS-8a4edb95b8d1",
+          "file": "v1/assets/graduate-female.png",
+          "role": "demonstration_character_only",
+          "sha256": "8a4edb95b8d19356acd2ad83252654468f14b5ac428fd2d83b7b0a686cde0782"
+        },
+        {
+          "id": "FONT-NotoSansSC",
+          "file": "v1/assets/NotoSansSC.ttf",
+          "role": "font",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+        }
+      ],
+      "source_html_sha256": "ab8b8597558559f5f2d38f644086fb37e870f9fd3c569a2ef67808eb06a0cb0e",
+      "shell_html_sha256": "a5171c6bef139f38fa6f82ef39c053daf365c56ffd6c195f9ca672e1f64ff266",
+      "reference_content_sha256": "d89d3aa55b3d8c0fae13a8fd5930e9d5e8ade54e3113c204b5668a37343f6010",
+      "demo_body_sha256": "b793d3442f1cc9ff99dd187ecb03f8e99380d8ffea0b10327cfe0ae4750005b8",
+      "source_css_sha256": "19860118220577c269efae3879e47ab1b5d4a9c07f50fdd52315a45bac4670ca",
+      "preview_png_sha256": "61095a961d2da0e9cb869b841ee4a98c99cd744eaed9f0eb55a3fcc9bb652d10",
+      "user_approval_evidence": "用户于 2026-12-03 在本次对话明确确认浅色母版和02关键帧：我确认母版和关键帧了，你帮我生成。",
+      "locked_regions": [
+        "header",
+        "logo",
+        "header_rule",
+        "caption_zone",
+        "palette",
+        "type_scale"
+      ],
+      "flexible_regions": [
+        "chapter_text",
+        "body_scene",
+        "role_asset",
+        "caption_text",
+        "timeline"
+      ],
+      "source_reference": "v1/source-reference.png",
+      "style_id": "soft_green"
+    }
+  ]
+}

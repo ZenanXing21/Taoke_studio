@@ -1,0 +1,22 @@
+{
+  "name": "从想法到短片",
+  "ratio": "16:9",
+  "scenes": [
+    {"name":"开场 · 从想法到短片","duration":5,"bg":"#101b17","layers":[
+      {"type":"shape","name":"右侧底板","x":1230,"y":146,"w":480,"h":734,"radius":54,"color":"#223831"},
+      {"type":"shape","name":"右侧绿色卡片","x":1165,"y":302,"w":478,"h":256,"radius":38,"color":"#c9f471"},
+      {"type":"shape","name":"右侧浅色卡片","x":1286,"y":610,"w":465,"h":125,"radius":32,"color":"#e6eadd","start":0.2,"motion":"rise"},
+      {"type":"shape","name":"分隔线","x":135,"y":821,"w":802,"h":4,"color":"#436252"},
+      {"type":"text","name":"章节","text":"创意工作流","x":137,"y":184,"w":750,"h":65,"size":37,"weight":650,"color":"#c9f471"},
+      {"type":"text","name":"主标题","text":"从想法\n到短片","x":124,"y":301,"w":970,"h":390,"size":148,"weight":850,"color":"#eff5ec"},
+      {"type":"text","name":"副标题","text":"让每个镜头都可以随手调整","x":137,"y":710,"w":940,"h":88,"size":44,"color":"#b3c6bc","start":0.25,"motion":"rise"},
+      {"type":"text","name":"卡片标签","text":"画面 × 节奏","x":1212,"y":393,"w":385,"h":75,"size":53,"weight":800,"color":"#152617"},
+      {"type":"text","name":"第二张卡片标签","text":"可编辑元素","x":1352,"y":644,"w":350,"h":60,"size":39,"weight":700,"color":"#233832","start":0.2,"motion":"rise"}
+    ]},
+    {"name":"下一步 · 排出制作顺序","duration":4,"bg":"#15241e","layers":[
+      {"type":"text","name":"主标题","text":"排出制作顺序","x":140,"y":132,"w":1640,"h":180,"size":112,"weight":800,"color":"#edf4ea"},
+      {"type":"shape","name":"流程底板","x":135,"y":411,"w":1650,"h":354,"radius":52,"color":"#2b4539","motion":"rise"},
+      {"type":"text","name":"流程","text":"想法    →    分镜    →    制作","x":210,"y":506,"w":1500,"h":170,"size":93,"weight":700,"align":"center","color":"#d5f992","start":0.15,"motion":"rise"}
+    ]}
+  ]
+}

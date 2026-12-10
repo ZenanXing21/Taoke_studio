@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>短视频渲染</title>
+<link rel="stylesheet" href="scene.css">
+<style>html,body{margin:0;width:100%;height:100%;overflow:hidden}.stage{height:100vh}</style>
+<body><script type="module">
+import {makeStage,paint} from './scene.js';
+const {project,assets} = await fetch('./snapshot.json').then(r => r.json());
+await document.fonts.load('16px StudioNoto');
+const stage = makeStage(project);
+document.body.append(stage);
+let previousFrame = null;
+window.__hf = {async seek(t, allowReuse = false) {
+  paint(stage, project, t, id => assets[id]);
+  const video = stage.querySelector('video');
+  const frame = allowReuse && !video ? stage.outerHTML : null;
+  if (frame !== null && frame === previousFrame) return false;
+  await document.fonts.ready;
+  await Promise.all([...stage.querySelectorAll('img')].map(img => img.decode()));
+  if (video && (video.seeking || video.readyState < 2)) {
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(Error('视频素材不能定位到当前帧')), 7000);
+      const ready = () => {if (!video.seeking && video.readyState >= 2) {clearTimeout(timer);resolve();}};
+      video.addEventListener('seeked', ready, {once:true});
+      video.addEventListener('loadeddata', ready, {once:true});
+      video.addEventListener('error', () => {clearTimeout(timer);reject(Error('视频素材无法解码'));}, {once:true});
+      ready();
+    });
+  }
+  previousFrame = frame;
+  return true;
+}};
+await window.__hf.seek(0);
+window.renderReady = true;
+</script></body></html>

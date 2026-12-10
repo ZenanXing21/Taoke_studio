@@ -1,0 +1,4 @@
+interface:
+  display_name: "微课程制作与迭代"
+  short_description: "审核口播并选择视觉风格与讲师，按音频同步制作PPT或代码动画微课程"
+  default_prompt: "使用 $ppt-microcourse 制作微课程，沿用已确认的路线与音频，先核对并审核口播，再按内容选择风格、讲师出镜方式和图形，完成字幕同步及成片检查。"

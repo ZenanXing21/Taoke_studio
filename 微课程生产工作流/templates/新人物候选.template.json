@@ -1,0 +1,13 @@
+{
+  "image": "候选图片.png",
+  "role_id": "boss",
+  "role_name": "老板",
+  "identity_description": "<待用户确认的人物外观和身份描述>",
+  "tags": ["老板", "企业负责人", "<待用户确认的风格标签>"],
+  "title": "<候选标题>",
+  "style_id": "<当前系列风格 ID>",
+  "use_cases": "<适用的教学情境和限制>",
+  "version": "v1",
+  "prompt": "<实际用于生成此图片的完整提示词>",
+  "generation_method": "<生成工具及提示词记录路径>"
+}

@@ -1,0 +1,23 @@
+{
+  "source_ppt": "原始宣传材料：《00 AI落地官赋能营-简介》PPT 第 6 页",
+  "source_ppt_sha256": "36087ce039773e903bf14b03e3d873fca781a07b77098a79863b89c3a1349ffa",
+  "poster_image": "poster.png",
+  "poster_image_sha256": "dd58165a81924e56b1c44591b84bc0c9da599c60f7633139728fd5959cf1bed5",
+  "note": "海报三个阶段分别从 1 编号。海报条目只用于定位课程归属；片头显示的 COURSE NN 须人工确认，不能跨阶段自动推算连续编号。",
+  "items": [
+    {"stage": 1, "item": 1, "mode": "自在学考练聊", "duration_min": 10, "topic": "懂方向：AI落地官认知与职业发展"},
+    {"stage": 1, "item": 2, "mode": "自在学考练聊", "duration_min": 10, "topic": "懂老板：换位思考，相互成就"},
+    {"stage": 1, "item": 3, "mode": "自在学考练聊", "duration_min": 60, "topic": "懂管理：谋全局方可谋一域"},
+    {"stage": 1, "item": 4, "mode": "自在学考练聊", "duration_min": 20, "topic": "懂业务：理解业务，以例会为抓手，不断推进"},
+    {"stage": 1, "item": 5, "mode": "自在学考练聊", "duration_min": 20, "topic": "懂业务&AI：AI适宜场景判定"},
+    {"stage": 1, "item": 6, "mode": "自在学考练聊", "duration_min": 20, "topic": "懂业务&AI：AI落地方案制定"},
+    {"stage": 1, "item": 7, "mode": "自在学考练聊", "duration_min": 20, "topic": "懂萃取：SIPOC萃取业务SOP"},
+    {"stage": 1, "item": 8, "mode": "自在学考练聊", "duration_min": 15, "topic": "懂AI+：AI软件架构与开发要点"},
+    {"stage": 2, "item": 1, "mode": "腾讯会议带教", "duration_min": 60, "topic": "懂萃取：SIPOC萃取业务SOP"},
+    {"stage": 2, "item": 2, "mode": "腾讯会议带教", "duration_min": 60, "topic": "懂AI+：简历管理Agent开发实操"},
+    {"stage": 2, "item": 3, "mode": "腾讯会议带教", "duration_min": 120, "topic": "懂AI+：销售流程Agent开发实操"},
+    {"stage": 3, "item": 1, "mode": "线下小班带教", "duration_min": 150, "topic": "懂AI+：企业招聘工作Agent实操"},
+    {"stage": 3, "item": 2, "mode": "线下小班带教", "duration_min": 180, "topic": "懂AI+：企业知识问答Agent实操"},
+    {"stage": 3, "item": 3, "mode": "线下小班带教", "duration_min": 90, "topic": "懂管理：4F复盘及4F例会演练"}
+  ]
+}

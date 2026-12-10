@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "audio_sha256": "REPLACE_WITH_FORMAL_AUDIO_SHA256",
+  "srt_sha256": "REPLACE_WITH_CALIBRATED_SRT_SHA256",
+  "granularity_instruction": "用户指定的拆镜细粒度与分段规则",
+  "template_policy": {
+    "mode": "unified",
+    "reason": "根据内容逻辑说明主体版式统一或变化；品牌外框保持一致"
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "start": 0.0,
+      "duration": 1.0,
+      "cue_numbers": [1],
+      "screen_text": "屏显短句",
+      "narration": "这一镜对应的已确认旁白原文",
+      "logic_role": "这一镜解释的问题、条件、过程或结论",
+      "logic_link": "它与前后镜头的因果、对比或递进关系",
+      "visual": "人物、业务物件和图形如何随旁白变化",
+      "layout_id": "本镜主体版式 ID；可随内容逻辑变化",
+      "effect": "本镜的动画效果或 none",
+      "effect_reason": "该效果如何帮助理解此镜内容",
+      "visual_beats": [
+        {
+          "time": 0.2,
+          "cue_number": 1,
+          "spoken_trigger": "从本镜旁白或字幕选一个触发短语",
+          "element": "应在这时变化的画面元素",
+          "action": "appear/highlight/move/retire 等具体动作"
+        }
+      ],
+      "asset_ids": [],
+      "transition": "如何承接下一镜；末镜写收束方式"
+    }
+  ]
+}

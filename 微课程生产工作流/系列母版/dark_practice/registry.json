@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "series": "淘课 AI落地官赋能营",
+  "active_version": null,
+  "versions": [
+    {
+      "version": "v1",
+      "status": "pending_review",
+      "source_html": "v1/template.html",
+      "shell_html": "v1/shell.html",
+      "reference_content": "v1/reference-content.json",
+      "source_css": "v1/theme.css",
+      "preview_png": "v1/sample.png",
+      "assets": [
+        {
+          "id": "VIS-5c78651666eb",
+          "file": "v1/assets/logo.png",
+          "role": "brand_logo",
+          "sha256": "5c78651666eb054e3a91d63d7aeb657092ea3850d02bc02561287510355672ad"
+        },
+        {
+          "id": "VIS-8a4edb95b8d1",
+          "file": "v1/assets/graduate-female.png",
+          "role": "demonstration_character_only",
+          "sha256": "8a4edb95b8d19356acd2ad83252654468f14b5ac428fd2d83b7b0a686cde0782"
+        },
+        {
+          "id": "FONT-NotoSansSC",
+          "file": "v1/assets/NotoSansSC.ttf",
+          "role": "font",
+          "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+        }
+      ],
+      "source_html_sha256": "fc1ee4a4e423d90df3f7cc2f3c9562dbed4f5bd879be7f81e3eb23756eec924e",
+      "shell_html_sha256": "a5171c6bef139f38fa6f82ef39c053daf365c56ffd6c195f9ca672e1f64ff266",
+      "reference_content_sha256": "61fd4210324ed41da2904b1a9d4b32de63507f0d86b92a0f3239b10a42d97c22",
+      "demo_body_sha256": "2f23cfc5c0255cfc364857a57dbc78ac840ba461359f6196822eec2e4375d344",
+      "source_css_sha256": "f1e9ecf445b51fc0729fd8ea3892a92dc223e58180916448aab7fe143f26adb9",
+      "preview_png_sha256": "8ed2324b755ea95a278d707ccbb405faecd7fd765b8ea6b8ebb3009831d4d810",
+      "user_approval_evidence": null,
+      "locked_regions": [
+        "header",
+        "logo",
+        "header_rule",
+        "caption_zone",
+        "palette",
+        "type_scale"
+      ],
+      "flexible_regions": [
+        "chapter_text",
+        "body_scene",
+        "role_asset",
+        "caption_text",
+        "timeline"
+      ],
+      "source_reference": "v1/source-reference.png",
+      "style_id": "dark_practice"
+    }
+  ]
+}

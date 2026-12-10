@@ -1,0 +1,23 @@
+name: taoke-studio
+
+services:
+  studio:
+    image: "${STUDIO_IMAGE:-taoke-studio:local}"
+    build:
+      context: .
+      args:
+        NODE_IMAGE: "${STUDIO_NODE_IMAGE:-public.ecr.aws/docker/library/node:22-bookworm-slim}"
+    init: true
+    restart: unless-stopped
+    env_file:
+      - "${STUDIO_ENV_FILE:-./微课程生产工作流/短视频工作台/.env}"
+    environment:
+      STUDIO_HOST_PORT: "${STUDIO_HOST_PORT:-8766}"
+    ports:
+      - "${STUDIO_BIND_ADDRESS:-127.0.0.1}:${STUDIO_HOST_PORT:-8766}:8766"
+    shm_size: "512m"
+    volumes:
+      - studio-data:/opt/studio/短视频工作台项目
+
+volumes:
+  studio-data:

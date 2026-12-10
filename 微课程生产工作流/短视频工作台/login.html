@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录 · 淘课 Studio</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100dvh; display: grid; place-items: center; padding: 24px; background: #f4f7f1; color: #182e25; font: 16px system-ui, sans-serif }
+    main { width: min(100%, 420px); padding: clamp(24px, 6vw, 40px); border: 1px solid #dce6dc; border-radius: 20px; background: #fff }
+    h1 { margin: 0 0 10px; font-size: 30px }
+    p { margin: 0 0 24px; line-height: 1.6; color: #405b4f }
+    nav { display: grid; gap: 10px }
+    .login-button { padding: 12px; color: #fff; background: #194a36; border-radius: 9px; text-align: center; text-decoration: none; font-weight: 650 }
+    .login-button:hover { background: #246048 }
+    .login-button:focus-visible { outline: 2px solid #246048; outline-offset: 3px }
+    .login-error { padding: 12px; background: #fff3e9; border: 1px solid #eacbb2; border-radius: 8px; color: #803613 }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>淘课 Studio</h1>
+    <p>使用企业的培训宝账号进入个人工作区。</p>
+    {{notice}}
+    <nav aria-label="登录入口">{{entrances}}</nav>
+  </main>
+</body>
+</html>
